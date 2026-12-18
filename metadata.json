@@ -1,0 +1,6 @@
+{
+  "name": "woongjin PREED · 부천중앙",
+  "description": "웅진프리드라이프 부천중앙 전현정 본부장 - 24시간 긴급 장례접수, 상품소개서 요약, 진행 절차 및 오시는 길 안내",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
